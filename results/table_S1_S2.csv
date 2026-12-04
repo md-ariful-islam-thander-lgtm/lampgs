@@ -1,0 +1,5 @@
+scene,method,PSNR,beta learned,effective (truth),rel.err vs effective,colour order correct,lamp pos error (m)
+S1,Water baseline,29.7959,"[0.0254, 0.0365, 0.0338]","[0.204, 0.052, 0.031]","[0.88, 0.3, 0.1]",False,
+S1,LampGS physics,31.7966,"[0.19336, 0.04653, 0.02339]","[0.204, 0.052, 0.031]","[0.05, 0.11, 0.24]",True,0.62
+S2,Water baseline,30.2166,"[0.0529, 0.0449, 0.0488]","[0.274, 0.076, 0.11]","[0.81, 0.41, 0.56]",True,
+S2,LampGS physics,32.2785,"[0.23765, 0.05781, 0.08798]","[0.274, 0.076, 0.11]","[0.13, 0.24, 0.2]",True,0.59

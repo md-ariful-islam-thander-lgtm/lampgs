@@ -1,0 +1,9 @@
+torch
+gsplat
+numpy
+Pillow
+imageio
+opencv-python-headless
+plyfile
+lpips
+mitsuba  # only for lampsim.py

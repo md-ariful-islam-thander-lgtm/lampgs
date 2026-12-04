@@ -1,0 +1,10 @@
+{
+  "finished_at": "2026-11-30T12:22:52.958372",
+  "results": {
+    "psnr": 30.731,
+    "ssim": 0.7248,
+    "lpips": 0.5549,
+    "num_gaussians": 89190,
+    "minutes_this_session": 14.7
+  }
+}

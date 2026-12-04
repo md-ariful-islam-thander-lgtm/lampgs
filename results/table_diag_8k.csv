@@ -1,0 +1,9 @@
+experiment,test PSNR @ 8k,SSIM (8k runs),LPIPS (8k runs),"beta_D (R,G,B)",lamp position,exposure spread
+"3DGS (SH 3), reference",27.468,,,,,
+"Water seed 0, reference",27.424,,,,,
+"Water seed 1, reference",27.69,,,,,
+LampGS v1.1 (earlier test),25.074,0.785,0.4697,"[0.0007, 0.00044, 0.00032]","[-0.28919, 0.84182, 0.11823]",
+Tab 1: LampGS + SH 1,25.771,0.7817,0.4488,"[0.0007, 0.00042, 0.00036]","[-0.03959, 0.99795, -0.07257]",
+Tab 2: LampGS + frame exposure,25.547,0.7936,0.4613,"[0.00157, 0.00078, 0.00054]","[-0.77006, 0.73035, 0.0609]",0.4042
+Tab 3: LampGS no cosine,25.516,0.7855,0.4602,"[0.00057, 0.00032, 0.00029]","[-0.13531, 0.50343, -0.14354]",
+Tab 4: 3DGS SH 0,27.675,0.8249,0.351,,,

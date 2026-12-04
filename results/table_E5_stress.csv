@@ -1,0 +1,9 @@
+scene,condition,"truth (R,G,B)",method,runs,PSNR,SSIM,"beta_D mean (R,G,B)",error % mean,order correct
+S2lo,half turbidity,"0.137, 0.038, 0.055",LampGS,1,34.30,0.812,"0.155, 0.048, 0.066","13, 27, 19",1/1
+S2lo,half turbidity,"0.137, 0.038, 0.055",Water baseline,1,32.28,0.799,"0.056, 0.036, 0.045","59, 4, 19",1/1
+S2,reference,"0.274, 0.076, 0.110",LampGS,3,32.49 +- 0.16,0.741,"0.257, 0.070, 0.102","6, 11, 8",3/3
+S2,reference,"0.274, 0.076, 0.110",Water baseline,2,30.64 +- 0.43,0.729,"0.056, 0.045, 0.050","80, 40, 54",2/2
+S2hi,double turbidity,"0.548, 0.151, 0.220",LampGS,1,30.15,0.669,"0.193, 0.139, 0.161","65, 8, 27",1/1
+S2hi,double turbidity,"0.548, 0.151, 0.220",Water baseline,1,29.95,0.674,"0.074, 0.067, 0.063","86, 56, 71",0/1
+S2c,constant distance,"0.274, 0.076, 0.110",LampGS,1,26.81,0.507,"0.001, 0.000, 0.000","100, 100, 100",0/1
+S2c,constant distance,"0.274, 0.076, 0.110",Water baseline,1,26.69,0.505,"0.002, 0.002, 0.003","99, 97, 98",0/1

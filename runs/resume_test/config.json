@@ -1,0 +1,6 @@
+{
+  "task": "resume_test",
+  "iters": 3000,
+  "lr": 0.001,
+  "seed": 0
+}

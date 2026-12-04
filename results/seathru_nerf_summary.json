@@ -1,0 +1,138 @@
+{
+ "Curasao": {
+  "sparse_dir": "/SeathruNeRF_dataset/Curasao/sparse/0",
+  "image_folders": {
+   "images_wb": {
+    "count": 21,
+    "size": [
+     1776,
+     1182
+    ],
+    "matched_to_poses": 21
+   }
+  },
+  "num_registered": 21,
+  "num_points": 25837,
+  "cameras": {
+   "1": {
+    "model": "OPENCV",
+    "size": [
+     1776,
+     1182
+    ],
+    "params": [
+     1960.08,
+     1961.79,
+     894.38,
+     580.63,
+     -0.09,
+     0.15,
+     -0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "IUI3-RedSea": {
+  "sparse_dir": "/SeathruNeRF_dataset/IUI3-RedSea/sparse/0",
+  "image_folders": {
+   "Images_wb": {
+    "count": 29,
+    "size": [
+     1370,
+     913
+    ],
+    "matched_to_poses": 29
+   }
+  },
+  "num_registered": 29,
+  "num_points": 21907,
+  "cameras": {
+   "1": {
+    "model": "OPENCV",
+    "size": [
+     1370,
+     913
+    ],
+    "params": [
+     1518.5,
+     1519.36,
+     685.91,
+     450.59,
+     -0.08,
+     0.14,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "JapaneseGradens-RedSea": {
+  "sparse_dir": "/SeathruNeRF_dataset/JapaneseGradens-RedSea/sparse/0",
+  "image_folders": {
+   "images_wb": {
+    "count": 20,
+    "size": [
+     1370,
+     913
+    ],
+    "matched_to_poses": 20
+   }
+  },
+  "num_registered": 20,
+  "num_points": 21140,
+  "cameras": {
+   "1": {
+    "model": "OPENCV",
+    "size": [
+     1370,
+     913
+    ],
+    "params": [
+     1511.45,
+     1513.01,
+     686.69,
+     455.9,
+     -0.09,
+     0.15,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "Panama": {
+  "sparse_dir": "/SeathruNeRF_dataset/Panama/sparse/0",
+  "image_folders": {
+   "images_wb": {
+    "count": 18,
+    "size": [
+     1776,
+     1182
+    ],
+    "matched_to_poses": 18
+   }
+  },
+  "num_registered": 18,
+  "num_points": 22501,
+  "cameras": {
+   "1": {
+    "model": "OPENCV",
+    "size": [
+     1776,
+     1182
+    ],
+    "params": [
+     1961.26,
+     1958.02,
+     891.33,
+     583.51,
+     -0.09,
+     0.15,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ }
+}

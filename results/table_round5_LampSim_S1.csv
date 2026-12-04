@@ -1,0 +1,5 @@
+method,status,PSNR,SSIM,LPIPS,free_fraction,beta_D learned,"beta rel. error (R,G,B)",red>green>blue?,lamp pos learned,lamp pos error (m),lamp axis error (deg)
+3DGS,DONE,30.9732,0.7275,0.5832,,,,,,,
+Water,DONE,29.7959,0.7101,0.5785,,"[0.0254, 0.0365, 0.0338]","[0.92, 0.64, 0.52]",False,,,
+LampGS physics only,DONE,31.7966,0.7306,0.5891,0.0,"[0.19336, 0.04653, 0.02339]","[0.36, 0.53, 0.67]",True,"[0.00793, 0.08976, -0.10636]",0.619,24.0
+LampGS v1.4 best + free,DONE,31.7722,0.7301,0.5876,0.1114,"[0.11184, 0.06877, 0.04194]","[0.63, 0.31, 0.4]",True,"[0.01722, 0.07824, 0.18338]",0.648,23.7

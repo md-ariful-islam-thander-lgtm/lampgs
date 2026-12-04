@@ -1,0 +1,9 @@
+scene,method,runs,PSNR,"beta_D (R,G,B)","error % (R,G,B)",order R>G<B like truth
+S1,3DGS,1,30.97 +- 0.00,- (no water model),,
+S1,Water baseline,2,29.63 +- 0.16,- (no water model),,
+S1,RIF-style,3,32.32 +- 0.03,"0.038, 0.077, 0.058","81, 47, 86",0/3
+S1,LampGS,3,31.98 +- 0.24,"0.187, 0.039, 0.017","9, 24, 46",0/3
+S2,3DGS,1,31.13 +- 0.00,- (no water model),,
+S2,Water baseline,2,30.64 +- 0.43,- (no water model),,
+S2,RIF-style,3,32.14 +- 0.12,"0.032, 0.044, 0.026","88, 42, 76",0/3
+S2,LampGS,3,32.49 +- 0.16,"0.257, 0.070, 0.102","6, 8, 7",3/3
